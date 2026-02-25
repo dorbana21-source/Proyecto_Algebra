@@ -12,21 +12,23 @@ namespace PROYECTOFINALL
     {
         static void Main(string[] args)
         {
-            
+            Console.ForegroundColor = ConsoleColor.Green;
             //Esta gran cantidad de Console.WriteLine, son el menu.
-            Console.WriteLine("\t\t\t\t\t==CALCULADORA DE MATRICES==");
+            Console.WriteLine("\t\t\t\t\t      ===CALCULADORA DE MATRICES===");
             Console.WriteLine("1. Multiplpicar Matrices.");
-            Console.WriteLine("===Calculadora de Determinantes===");
-            Console.WriteLine("2. Regla De Sarrus(3x3)");
+            Console.WriteLine("\n===Calculadora de Determinantes===");
+            Console.WriteLine("\n2. Regla De Sarrus(3x3)");
             Console.WriteLine("3. Expansion por Laplace");
-            Console.WriteLine("===Resolver ecuaciones lineales===");
-            Console.WriteLine("4. Metodo de Cramer");
+            Console.WriteLine("\n===Resolver ecuaciones lineales===");
+            Console.WriteLine("\n4. Metodo de Cramer");
             Console.WriteLine("5. Metodo de Gauss");
 
             Console.WriteLine("\nIntroduzca el digito de su opcion");
             int opcion = Convert.ToInt32(Console.ReadLine()); 
 
-            switch(opcion)
+            switch(opcion) //Switch es para opciones, digamos que ponemos 2, asi que switch se ejecutara hasta
+                           //que uno de sus casos sea igual a 2, entonces se ejecutara el codigo dentro de ese caso. 
+                           //Luego saldra del Switch.
             {
                 case 1:
                     Multiplicacion.Ejecutar();
@@ -43,7 +45,7 @@ namespace PROYECTOFINALL
                 case 5:
                     Gauss.Ejecutar();
                     break;
-                default:
+                default: //Default, es el caso que se ejecuta si no se ingresa ningun valor que coincida con los casos anteriores.
                     Console.WriteLine("No es una opcion elegible, intente de nuevo");
                     break;
 

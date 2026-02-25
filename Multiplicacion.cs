@@ -6,7 +6,10 @@ using System.Threading.Tasks;
 
 namespace PROYECTOFINALL
 {
-    public class Multiplicacion
+    public class Multiplicacion /* Creamos otra clase, veamos la clase como "carros"
+                                 * y lo que tiene denteo como las marcas, esto nos sirve
+                                 * para una mejor organizacion. La hacemos publica. para que
+                                 se pueda acceder en ella desde otras clases. */
     {
         public static void Ejecutar()
         {

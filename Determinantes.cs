@@ -8,7 +8,8 @@ namespace PROYECTOFINALL
 {
     public class Determinantes
     {
-        public static void Ejecutar()
+        public static void Ejecutar() /* Este es un metodo, lo creamos para que el codigo sea mas organizado. Este ejecuta un codigo en especifico
+                                       * y lo ponemos en publico para que se pueda ejecutar desde otras clases. */
         {
             Console.WriteLine("Ingrese el tamaño de la matriz (2 o 3):");
             int tamaño = Convert.ToInt32(Console.ReadLine());
