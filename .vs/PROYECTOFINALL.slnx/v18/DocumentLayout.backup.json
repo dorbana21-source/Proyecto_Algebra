@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dorba\\OneDrive\\Documentos\\PROYECTOFINALL\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A56D5064-2464-40C7-A06F-79BBDE193AC4}|PROYECTOFINALL.csproj|C:\\Users\\dorba\\OneDrive\\Documentos\\PROYECTOFINALL\\gauss.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A56D5064-2464-40C7-A06F-79BBDE193AC4}|PROYECTOFINALL.csproj|solutionrelative:gauss.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A56D5064-2464-40C7-A06F-79BBDE193AC4}|PROYECTOFINALL.csproj|c:\\users\\dorba\\onedrive\\documentos\\proyectofinall\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A56D5064-2464-40C7-A06F-79BBDE193AC4}|PROYECTOFINALL.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A56D5064-2464-40C7-A06F-79BBDE193AC4}|PROYECTOFINALL.csproj|C:\\Users\\dorba\\OneDrive\\Documentos\\PROYECTOFINALL\\laplace.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A56D5064-2464-40C7-A06F-79BBDE193AC4}|PROYECTOFINALL.csproj|solutionrelative:laplace.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A56D5064-2464-40C7-A06F-79BBDE193AC4}|PROYECTOFINALL.csproj|C:\\Users\\dorba\\OneDrive\\Documentos\\PROYECTOFINALL\\determinantes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A56D5064-2464-40C7-A06F-79BBDE193AC4}|PROYECTOFINALL.csproj|solutionrelative:determinantes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A56D5064-2464-40C7-A06F-79BBDE193AC4}|PROYECTOFINALL.csproj|C:\\Users\\dorba\\OneDrive\\Documentos\\PROYECTOFINALL\\multiplicacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A56D5064-2464-40C7-A06F-79BBDE193AC4}|PROYECTOFINALL.csproj|solutionrelative:multiplicacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A56D5064-2464-40C7-A06F-79BBDE193AC4}|PROYECTOFINALL.csproj|C:\\Users\\dorba\\OneDrive\\Documentos\\PROYECTOFINALL\\cramermetodo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A56D5064-2464-40C7-A06F-79BBDE193AC4}|PROYECTOFINALL.csproj|solutionrelative:cramermetodo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CramerMetodo.cs",
+              "DocumentMoniker": "C:\\Users\\dorba\\OneDrive\\Documentos\\PROYECTOFINALL\\CramerMetodo.cs",
+              "RelativeDocumentMoniker": "CramerMetodo.cs",
+              "ToolTip": "C:\\Users\\dorba\\OneDrive\\Documentos\\PROYECTOFINALL\\CramerMetodo.cs",
+              "RelativeToolTip": "CramerMetodo.cs",
+              "ViewState": "AgIAAIcAAAAAAAAAAAAowAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T00:08:54.899Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Gauss.cs",
+              "DocumentMoniker": "C:\\Users\\dorba\\OneDrive\\Documentos\\PROYECTOFINALL\\Gauss.cs",
+              "RelativeDocumentMoniker": "Gauss.cs",
+              "ToolTip": "C:\\Users\\dorba\\OneDrive\\Documentos\\PROYECTOFINALL\\Gauss.cs",
+              "RelativeToolTip": "Gauss.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T00:29:48.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Laplace.cs",
+              "DocumentMoniker": "C:\\Users\\dorba\\OneDrive\\Documentos\\PROYECTOFINALL\\Laplace.cs",
+              "RelativeDocumentMoniker": "Laplace.cs",
+              "ToolTip": "C:\\Users\\dorba\\OneDrive\\Documentos\\PROYECTOFINALL\\Laplace.cs",
+              "RelativeToolTip": "Laplace.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAwwEUAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T18:47:28.101Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Determinantes.cs",
+              "DocumentMoniker": "C:\\Users\\dorba\\OneDrive\\Documentos\\PROYECTOFINALL\\Determinantes.cs",
+              "RelativeDocumentMoniker": "Determinantes.cs",
+              "ToolTip": "C:\\Users\\dorba\\OneDrive\\Documentos\\PROYECTOFINALL\\Determinantes.cs",
+              "RelativeToolTip": "Determinantes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T18:35:48.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Multiplicacion.cs",
+              "DocumentMoniker": "C:\\Users\\dorba\\OneDrive\\Documentos\\PROYECTOFINALL\\Multiplicacion.cs",
+              "RelativeDocumentMoniker": "Multiplicacion.cs",
+              "ToolTip": "C:\\Users\\dorba\\OneDrive\\Documentos\\PROYECTOFINALL\\Multiplicacion.cs",
+              "RelativeToolTip": "Multiplicacion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T18:18:31.127Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\dorba\\OneDrive\\Documentos\\PROYECTOFINALL\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\dorba\\OneDrive\\Documentos\\PROYECTOFINALL\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T01:14:26.06Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

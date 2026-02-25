@@ -1,0 +1,14 @@
+C:\Users\Lolme\source\repos\PROYECTOFINALL\bin\Debug\PROYECTOFINALL.exe.config
+C:\Users\Lolme\source\repos\PROYECTOFINALL\bin\Debug\PROYECTOFINALL.exe
+C:\Users\Lolme\source\repos\PROYECTOFINALL\bin\Debug\PROYECTOFINALL.pdb
+C:\Users\Lolme\source\repos\PROYECTOFINALL\obj\Debug\PROYECTOFINALL.csproj.AssemblyReference.cache
+C:\Users\Lolme\source\repos\PROYECTOFINALL\obj\Debug\PROYECTOFINALL.csproj.CoreCompileInputs.cache
+C:\Users\Lolme\source\repos\PROYECTOFINALL\obj\Debug\PROYECTOFINALL.exe
+C:\Users\Lolme\source\repos\PROYECTOFINALL\obj\Debug\PROYECTOFINALL.pdb
+C:\Users\dorba\OneDrive\Documentos\PROYECTOFINALL\bin\Debug\PROYECTOFINALL.exe.config
+C:\Users\dorba\OneDrive\Documentos\PROYECTOFINALL\bin\Debug\PROYECTOFINALL.exe
+C:\Users\dorba\OneDrive\Documentos\PROYECTOFINALL\bin\Debug\PROYECTOFINALL.pdb
+C:\Users\dorba\OneDrive\Documentos\PROYECTOFINALL\obj\Debug\PROYECTOFINALL.csproj.AssemblyReference.cache
+C:\Users\dorba\OneDrive\Documentos\PROYECTOFINALL\obj\Debug\PROYECTOFINALL.csproj.CoreCompileInputs.cache
+C:\Users\dorba\OneDrive\Documentos\PROYECTOFINALL\obj\Debug\PROYECTOFINALL.exe
+C:\Users\dorba\OneDrive\Documentos\PROYECTOFINALL\obj\Debug\PROYECTOFINALL.pdb
