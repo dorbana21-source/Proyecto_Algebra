@@ -35,18 +35,9 @@ namespace PROYECTOFINALL
             {
                 for (int j = 0; j < tamaño; j++)
                 {
-                    Console.WriteLine("Ingrese valor [" + i + "," + j + "]");
-                    matriz[i, j] = Convert.ToInt32(Console.ReadLine());
-                }
-            }
-
-            for (int i = 0; i < tamaño; i++)
-            {
-                for (int j = 0; j < tamaño; j++)
-                {
                     Console.Write(matriz[i, j] + " ");
                 }
-                Console.WriteLine();
+                Console.WriteLine("");
             }
 
             if (tamaño == 2)

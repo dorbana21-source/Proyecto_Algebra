@@ -24,7 +24,8 @@ namespace PROYECTOFINALL
             Console.WriteLine("5. Metodo de Gauss");
 
             Console.WriteLine("\nIntroduzca el digito de su opcion");
-            int opcion = Convert.ToInt32(Console.ReadLine()); 
+            int opcion = Convert.ToInt32(Console.ReadLine());
+            Console.Clear();
 
             switch(opcion) //Switch es para opciones, digamos que ponemos 2, asi que switch se ejecutara hasta
                            //que uno de sus casos sea igual a 2, entonces se ejecutara el codigo dentro de ese caso. 

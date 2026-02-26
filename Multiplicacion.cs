@@ -83,9 +83,9 @@ namespace PROYECTOFINALL
 
         static void LeerMatriz(int[,] matriz, int filas, int columnas)
         {
-            for (int i = 0; i < filas; i++)
+            for (int i = 0; i < matriz.GetLength(0); i++)
             {
-                for (int j = 0; j < columnas; j++)
+                for (int j = 0; j < matriz.GetLength(1); j++)
                 {
                     Console.WriteLine("Ingrese valor [" + i + "," + j + "]");
                     matriz[i, j] = Convert.ToInt32(Console.ReadLine());
@@ -95,9 +95,9 @@ namespace PROYECTOFINALL
 
         static void MostrarMatriz(int[,] matriz, int filas, int columnas)
         {
-            for (int i = 0; i < filas; i++)
+            for (int i = 0; i < matriz.GetLength(0); i++)
             {
-                for (int j = 0; j < columnas; j++)
+                for (int j = 0; j < matriz.GetLength(1); j++)
                 {
                     Console.Write(matriz[i, j] + "\t");
                 }
